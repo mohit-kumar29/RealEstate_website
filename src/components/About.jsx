@@ -28,12 +28,13 @@ const About = () => {
                     </div>
 
                 </div>
-                <p className='my-10 max-w-lg'>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ducimus doloribus minus reiciendis. Voluptates impedit obcaecati totam dolorum iusto, vitae ipsa ad placeat officia autem mollitia iste a. Earum, perspiciatis quibusdam!</p>
+                <p className='my-10 max-w-lg'>We provide a modern real estate platform designed to simplify property discovery, comparison, and decision-making. Our goal is to connect buyers, sellers, and renters through a seamless, transparent, and user-friendly experience.</p>
                 <button className='bg-blue-600 text-white px-8 py-2 rounded'>Learn More</button>
             </div> 
         </div>
     </div>
   )
 }
+
 
 export default About
